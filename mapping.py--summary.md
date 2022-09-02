@@ -8,6 +8,7 @@
 * BJ  Bulgarian
 * UA  Ukrainian
 
+
 |   id | cyr_u   | lat_u   | cyr_l   | lat_l   |
 |------+---------+---------+---------+---------|
 |    0 | А       | A       | а       | a       |
